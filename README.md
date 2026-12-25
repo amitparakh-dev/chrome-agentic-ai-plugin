@@ -96,7 +96,7 @@ Copy-Item .env.example .env
 Edit `.env` and add your key:
 
 ```env
-OPENROUTER_API_KEY=sk-or-v1-your-key-here
+OPENROUTER_API_KEY=<replace-with-your-key-here>
 OPENROUTER_MODEL=openrouter/free
 NEWS_API_KEY=
 ```
@@ -137,16 +137,6 @@ Examples:
 | United States | Symbol | `NVDA`, `MSFT`, `AAPL` |
 | India — NSE | Symbol + `.NS` | `INFY.NS`, `LICI.NS`, `ITC.NS`, `YESBANK.NS` |
 
-## Validation
-
-Run the included static validation script before a demonstration:
-
-```powershell
-python verify_project.py
-```
-
-It confirms that the project enforces the three-call limit, retains growing conversation history, includes three custom tools and schemas, logs every step, and renders the action trace.
-
 ## Project structure
 
 ```text
@@ -162,7 +152,6 @@ It confirms that the project enforces the three-call limit, retains growing conv
 │   └── main.py             # API and local CORS configuration
 ├── .env.example            # Safe configuration template
 ├── requirements.txt
-└── verify_project.py       # Assignment requirement checks
 ```
 
 ## Security and privacy
