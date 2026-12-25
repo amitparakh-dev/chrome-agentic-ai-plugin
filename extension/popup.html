@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Stock Research Agent</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Stock Research Agent</h1>
+      <p class="subhead">Live news + price movements for the last 5 days.</p>
+      <form id="research-form">
+        <label for="ticker">Ticker</label>
+        <div class="input-row">
+          <input id="ticker" name="ticker" maxlength="12" autocomplete="off" placeholder="MSFT OR LICI.NS" required />
+          <button id="submit" type="submit">Research</button>
+        </div>
+      </form>
+      <p id="status" class="status">Python server: checking…</p>
+      <section aria-live="polite">
+        <h2>Action trace</h2>
+        <div id="trace" class="trace"><p class="muted">Each live-data action will appear here.</p></div>
+      </section>
+      <section id="report-section" hidden>
+        <h2>Research brief</h2>
+        <div id="report" class="report"></div>
+      </section>
+      <p class="disclaimer">Educational research only — not financial advice.</p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
